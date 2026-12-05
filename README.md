@@ -2,6 +2,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/felixstuart/NYC-Idling-Detector/blob/main/NYC_Idling_Detection.ipynb)
 
+![Demo: raw camera frame, YOLOv8 detections, then tracked cars with idle timers](assets/demo.gif)
+
 NYC law prohibits vehicles from idling for more than 3 minutes 
 (1 minute near schools), with fines ranging from $350 to $2,000. 
 This project uses publicly available traffic camera feeds to 
@@ -21,13 +23,6 @@ flowchart LR
     E --> F{"Idle time over limit?"}
     F -->|yes| G[Flag violation]
 ```
-
-
-## Demo
-
-<img width="1212" height="831" alt="Screenshot 2026-05-03 at 12 45 44 PM" src="https://github.com/user-attachments/assets/b5339e9c-6598-49e4-94da-384ca618c351" />
-
-
 
 ## Setup
 
